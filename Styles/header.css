@@ -1,0 +1,174 @@
+      .header{
+        display: flex;
+        justify-content: space-between;
+        height: 57px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: white;
+        border-bottom-width: 1px;
+        border-bottom-style: solid;
+        border-bottom-color: rgb(222, 222, 222);
+        z-index: 100;
+      }
+
+      .left-section{
+       display: flex;
+       align-items: center;
+      }
+
+      .YouTube-Hamburger-icon{
+        height: 24px;
+        margin-right: 24px;
+        margin-left: 24px;
+      }
+      .YouTube-Logo{
+       width: 90px;
+      }
+
+      .middle-section{
+        flex: 1;
+        margin-left: 70px;
+        margin-right: 35px;
+        max-width: 500px;
+        align-items: center;
+        display: flex;
+      }
+         .Search-Bar{
+        height: 39px;      
+        margin-left: 10px;
+        flex: 1;
+        padding-left: 12px;
+        border-color:rgb(204, 204, 204);
+        border-style: solid;
+        border-width: 1px;
+        font-size: 16px;
+        border-radius: 33px 0 0 33px;
+        box-shadow: inset 0px 1px 2px rgb(238, 238, 238);
+        width: 0;
+      }
+      .Search-Bar:focus{
+        outline: none;
+        border-width: 1px;
+        border-color: rgb(29, 155, 240);
+        border-style: solid;
+        box-shadow: inset 0px 1px 2px rgb(238, 238, 238);
+      }
+      .Search-Bar::placeholder{
+        font-size: 16px;
+      }      
+      .YouTube-Search-Button{
+        height: 42.5px;
+        width: 66px;
+        background-color: rgb(240, 240, 240);
+        border-style: solid;
+        border-width: 1px;
+        border-color: rgb(204, 204, 204);
+        margin-left: -1px;
+        margin-right: 10px;
+        border-radius: 0 33px 33px 0;
+        position: relative;
+      }
+      .YouTube-Search-Button, 
+      .YouTube-Voice-Search-Button, 
+      .upload-icon-container,
+      .Youtube-Apps-icon-container,
+      .notifications-container{
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .YouTube-Search-Button:hover, 
+      .YouTube-Voice-Search-Button:hover,
+      .upload-icon-container:hover,
+      .Youtube-Apps-icon-container:hover,
+      .notifications-container:hover,
+      .current-user-picture,
+      .YouTube-Hamburger-icon:hover,
+      .YouTube-Logo:hover{
+         cursor: pointer;
+      }
+
+      .YouTube-Search-Button .tooltip, 
+      .YouTube-Voice-Search-Button .tooltip, 
+      .upload-icon-container .tooltip,
+      .Youtube-Apps-icon-container .tooltip,
+      .notifications-container .tooltip{
+        position: absolute;
+        background-color: rgba(96, 96, 96, 0.9);
+        color: white;
+        padding: 6px 10px;
+        font-family: Roboto, Arial;
+        font-size: 12px;
+        border-radius: 2px;
+        bottom: -40px;
+        opacity: 0;
+        transition: opacity 0.15s;
+        pointer-events: none;
+        white-space: nowrap;
+      }
+      
+      .YouTube-Search-Button:hover .tooltip, 
+      .YouTube-Voice-Search-Button:hover .tooltip,
+      .upload-icon-container:hover .tooltip,
+      .Youtube-Apps-icon-container:hover .tooltip,
+      .notifications-container:hover .tooltip{
+        opacity: 1;
+      }
+
+      .Search-icon{
+        height: 24px;
+      }
+
+      .YouTube-Voice-Search-Button{
+        height: 40px;
+        width: 40px;
+        border-radius: 20px;
+        background-color: rgb(240, 240, 240);
+        border: none;
+      }
+
+      .Voice-Search-icon{
+       height: 20px;
+      }
+      .right-section{
+       display: flex;
+       align-items: center;
+        width: 180px;
+        justify-content: space-between;
+        margin-right: 20px;
+        flex-shrink: 0;
+      }
+
+      .youtube-uploads-icon{
+       height: 24px;
+      }
+
+      .youtube-apps-icon{
+         height: 24px;
+      }
+
+      .notifications{
+         height: 24px;
+      }
+      .notifications-count{
+        position: absolute;
+        background-color: rgb(204, 0, 0);
+        color: white;
+        top: -4px;
+        right: -4px;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        font-size: 10px;
+        font-weight: 500;
+        border: 2px solid white;
+        border-radius: 10px;
+        padding-left: 5px;
+        padding-right: 5px;
+      }
+      .current-user-picture{
+        height: 32px;
+        border-radius: 16px;
+      }

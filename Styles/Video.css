@@ -1,0 +1,123 @@
+      .video-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        column-gap: 16px;
+        row-gap: 40px;
+      }
+
+      @media (max-width: 750px){
+        .video-grid{
+          grid-template-columns: 1fr 1fr;
+        }
+      }      
+    
+    .video-preview {
+     padding: 10px;
+     border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    }
+
+
+  .video-preview:hover {
+  background-color: rgb(235, 235, 235); 
+  }
+      .Thumbnail{
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      .video-title{
+        font-weight: 500;
+        line-height: 20px;
+        font-size: 14px;
+        margin-bottom: 10px;
+        color: black;
+        text-decoration: none;
+      }
+     
+      .video-stats{
+        color: rgb(96, 96, 96);
+        font-size: 12px;
+      }
+      .video-author{
+        margin-bottom: 5px;
+      }
+      .video-author a{
+        text-decoration: none;
+        color: rgb(96, 96, 96);
+        font-size: 12px;
+      }
+      .video-info-grid{
+        display: grid;
+        grid-template-columns: 50px 1fr;
+      }
+     .profile-picture{
+      width: 36px;
+      border-radius: 25px;
+     }
+     .channel-picture{
+      position: relative;
+     }
+     .profile-picture:hover + .channel-picture-tooltips{
+      opacity: 1;
+      pointer-events: auto;
+     }
+     .channel-picture-tooltips{
+      position: absolute;
+      display: flex;
+      width: 225px;
+      height: 72px;
+      background-color: white;
+      border-radius: 5px;
+      box-shadow: 
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      opacity: 0;
+      transition: opacity 0.15s;
+      pointer-events: none;
+     }
+     .channel-picture-same-container{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+     }
+     .channel-picture-same{
+      width: 45px;
+      width: 45px;
+      border-radius: 22.5px;
+     }
+     .channel-infos-tooltip{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+     }
+     .channel-name-tooltip,
+     .number-subscribers-tooltip{
+      text-decoration: none;
+     }
+     .channel-name-tooltip{
+      color: black;
+      font-weight: bold;
+      line-height: 25px;
+     }
+     .number-subscribers-tooltip{
+      color: rgb(96, 96, 96);
+      font-size: 14px;
+     }
+.Thumbnail-row{
+  margin-bottom: 8px;
+  position: relative;
+}
+.video-time{
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 4px;
+  border-radius: 2px;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: 8px;
+  right: 5px;
+}
